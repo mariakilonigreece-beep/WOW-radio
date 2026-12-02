@@ -15,7 +15,7 @@ Classical|http://listen.181fm.com/181-classical_128k.mp3
 Country|http://listen.181fm.com/181-kickincountry_128k.mp3
 Soul|http://listen.181fm.com/181-soul_128k.mp3
 R&B|http://listen.181fm.com/181-classicrnb_128k.mp3
-Relaxing|http://listen.181fm.com/181-chilled_128k.mp3
+Chilltrax|http://server1.chilltrax.com:9000/
 Indie / Alternative|http://listen.181fm.com/181-buzz_128k.mp3
 Yacht Rock|http://listen.181fm.com/181-yachtrock_128k.mp3
 Greek Hits|https://stream.newageradio.gr/listen/flac_gr/radio.mp3
